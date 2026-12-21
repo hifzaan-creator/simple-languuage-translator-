@@ -1,0 +1,9 @@
+langchain
+ipykernel
+langchain_groq
+langchain_core
+groq
+streamlit
+fastapi
+langserve
+sse_starlette
